@@ -1,4 +1,4 @@
-# [[Home]]
+# [[CoreLib Wiki | Home]]
 
 [[Installation]]
 
