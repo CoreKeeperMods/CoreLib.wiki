@@ -4,60 +4,88 @@
 
 * Test
 </details>
-<details><summary>[[Installation]]</summary>
+<details><summary>
+
+### [[Installation]]</summary>
 
 * Test
 </details>
-<details><summary>[[Editor Module]]</summary>
+<details><summary>
+
+### [[Editor Module]]</summary>
 
 ### Extra Files
 * [[How To Build Burst Files]]
 </details>
-<details><summary>[[CoreLib Module]]</summary>
+<details><summary>
+
+### [[CoreLib Module]]</summary>
 
 * Test
 </details>
-<details><summary>[[Audio Submodule]]</summary>
+<details><summary>
+
+### [[Audio Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Commands Submodule]]</summary>
+<details><summary>
+
+### [[Commands Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Drops Submodule]]</summary>
+<details><summary>
+
+### [[Drops Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Entity Submodule]]</summary>
+<details><summary>
+
+### [[Entity Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Equipment Submodule]]</summary>
+<details><summary>
+
+### [[Equipment Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Localization Submodule]]</summary>
+<details><summary>
+
+### [[Localization Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Resources Submodule]]</summary>
+<details><summary>
+
+### [[Resources Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Rewired Extension Submodule]]</summary>
+<details><summary>
+
+### [[Rewired Extension Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[Tilesets Submodule]]</summary>
+<details><summary>
+
+### [[Tilesets Submodule]]</summary>
 
 * Test
 </details>
-<details><summary>[[User Interface Submodule]]</summary>
+<details><summary>
+
+### [[User Interface Submodule]]</summary>
 
 * test
 </details>
-<details><summary>[[External Links|Links]]</summary>
+<details><summary>
+
+### [[External Links|Links]]</summary>
 
 * [[Mod.io Links|Links#Mod.io Links]]
 </details>
