@@ -1,0 +1,12 @@
+## Mod.io Links
+- [CoreLib](https://mod.io/g/corekeeper/m/core-lib)
+- [Audio Submodule](https://mod.io/g/corekeeper/m/corelibaudio)
+- [Commands Submodule](https://mod.io/g/corekeeper/m/corelibcommands)
+- [Drops Submodule](https://mod.io/g/corekeeper/m/corelibdrops)
+- [Entity Submodule](https://mod.io/g/corekeeper/m/corelibentity)
+- [Equipment Submodule](https://mod.io/g/corekeeper/m/corelibequipment)
+- [Localization Submodule](https://mod.io/g/corekeeper/m/coreliblocalization)
+- [Resources Submodule](https://mod.io/g/corekeeper/m/corelibresources)
+- [RewiredExtension Submodule](https://mod.io/g/corekeeper/m/corelibrewiredextension)
+- [Tilesets Submodule](https://mod.io/g/corekeeper/m/corelibtilesets)
+- [User Interface Submodule](https://mod.io/g/corekeeper/m/corelib-userinterface)
