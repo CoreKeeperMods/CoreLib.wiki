@@ -1,12 +1,12 @@
 <details><summary>
 
-### [[Home]]</summary>
+##### [[Home]]</summary>
 
 * Test
 </details>
 <details><summary>
 
-### [[Installation]]</summary>
+##### [[Installation]]</summary>
 
 * Test
 </details>
