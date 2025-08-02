@@ -1,5 +1,3 @@
-### CoreLib Wiki
-
 <details><summary>[[Home]]</summary>
 
 * Test
