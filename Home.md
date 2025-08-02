@@ -1,3 +1,3 @@
 Welcome to the CoreLib wiki!
 
-You'll find all the Documentation on CoreLib Here!
+The Following Wiki is a work in progress, please Look [here](../../tree/main/Assets/CoreLibPackage) for current documentation
