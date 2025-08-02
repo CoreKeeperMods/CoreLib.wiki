@@ -1,13 +1,14 @@
-To develop with CoreLib, you will need to install the CoreLib package into your mod SDK project.
-### Preparation
-CoreLib packages use git packages, this means you **MUST** install [git](https://git-scm.com/download/win) and add it to your PATH environment variable.  
+To develop with `CoreLib`, you will need to install the `CoreLib Package` into your `ModSDK Project`.
 
-Note:
-- After installing git make sure to close Unity and Unity Hub ***COMPLETELY!***
-- Unity Hub does not close when you close the window and needs to be exited from the Windows Notification Area
+## Preparation
+The `CoreLib Package` uses `git` packages, this means you **MUST** install [git](https://git-scm.com/download/win) and add it to your `PATH environment variable`.  
 
-### Installation
-Navigate to your mod SDK project root, and open the `Packages` folder. Edit the `manifest.json` file with your favorite text editor. 
+Notes:
+- After installing `git` make sure to close `Unity` and `Unity Hub` ***COMPLETELY!***
+- `Unity Hub` does not close when you close the window and needs to be exited from the `Windows Notification Area`
+
+## Installation
+Navigate to your `ModSDK Project` root, and open the `Packages` folder. Edit the `manifest.json` file with your favorite text editor. 
 
 Add following line at the beginning to your dependencies:
 ```
@@ -26,15 +27,11 @@ If you want to install latest version of CoreLib use `#main` at the end. However
 ```
 "ck.modding.corelib": "https://github.com/CoreKeeperMods/CoreLib.git?path=/Assets/CoreLibPackage#3.6.4",
 ```
-Please note that the CoreLibPackage version is separate from CoreLib submodules version on Mod IO. This is because this package combines all submodules and other tools. 
+Please note that the `CoreLib Package` version is separate from CoreLib submodules version on Mod.io. This is because this package combines all submodules and other tools. 
 
 To find out the correct version to target read the release notes for the CoreLibPackage [here](https://github.com/CoreKeeperMods/CoreLib/releases).
 
-### Done
-Now you can open your project, and you will have Core Lib ready to be used.
+## Done
+Now you can open your project, and you will have CoreLib ready to be used.
 
-![Unity Package Directory](./pics/package-directory.png)
-
-You can access CoreLib documentation from within your editor, by navigating to CoreLib package folder and viewing `README.md`
-
-![Unity Package Directory](./pics/corelib-readme.png)
+<img alt="package-directory" src="https://github.com/user-attachments/assets/ef618002-aec9-4add-89db-ce5112393096" />
