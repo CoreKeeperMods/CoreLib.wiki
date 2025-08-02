@@ -1,6 +1,6 @@
 # [[CoreLib Wiki | Home]]
-* ### [[Installation]]
-
+* [[Installation]]
+* <a href="http://www.stackoverflow.com" title="read more" id="link-sf" class="Link--primary">Read more</a>
 
 ## [[Editor Module]]
 ### Extra Files
