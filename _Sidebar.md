@@ -1,6 +1,6 @@
 # [[CoreLib Wiki | Home]]
 
-[[Installation]]
+> ## [[Installation]]
 
 
 <details><summary>
