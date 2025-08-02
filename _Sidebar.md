@@ -1,17 +1,62 @@
 ### CoreLib Wiki
-***
-* [Home](https://github.com/CoreKeeperMods/CoreLib/wiki/Home)
-* [Installation](https://github.com/CoreKeeperMods/CoreLib/wiki/Installation)
-* [Editor Module](https://github.com/CoreKeeperMods/CoreLib/wiki/Editor-Module)
-* [CoreLib Module](https://github.com/CoreKeeperMods/CoreLib/wiki/CoreLib-Module)
-* [Audio Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Audio-Submodule)
-* [Commands Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Commands-Submodule)
-* [Drops Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Drops-Submodule)
-* [Entity Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Entity-Submodule)
-* [Equipment Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Equipment-Submodule)
-* [Localization Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Localization-Submodule)
-* [Resources Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Resources-Submodule)
-* [RewiredExtension Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Rewired-Extension-Submodule)
-* [Tilesets Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Tilesets-Submodule)
-* [User Interface Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/User-Interface-Submodule)
-* [Additional Links](https://github.com/CoreKeeperMods/CoreLib/wiki/Links)
+
+<details><summary>[[Home]]</summary>
+
+* Test
+</details>
+<details><summary>[[Installation]]</summary>
+
+* Test
+</details>
+<details><summary>[[Editor Module]]</summary>
+
+* Test
+</details>
+<details><summary>[[CoreLib Module]]</summary>
+
+* Test
+</details>
+<details><summary>[[Audio Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Commands Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Drops Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Entity Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Equipment Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Localization Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Resources Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Rewired Extension Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[Tilesets Submodule]]</summary>
+
+* Test
+</details>
+<details><summary>[[User Interface Submodule]]</summary>
+
+* test
+</details>
+<details><summary>[[Links]]</summary>
+
+* test
+</details>
