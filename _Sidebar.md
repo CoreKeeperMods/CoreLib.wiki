@@ -2,82 +2,31 @@
 * ### [[Installation]]
 
 
-<details><summary>
-
-### [[Editor Module]]</summary>
-
+## [[Editor Module]]
 ### Extra Files
-* [[How To Build Burst Files]]
-</details>
-<details><summary>
+* #### [[How To Build Burst Files]]
 
-### [[CoreLib Module]]</summary>
+## [[CoreLib Module]]
 
-* Test
-</details>
-<details><summary>
+## [[Audio Submodule]]
 
-### [[Audio Submodule]]</summary>
+## [[Commands Submodule]]
 
-* Test
-</details>
-<details><summary>
+## [[Drops Submodule]]
 
-### [[Commands Submodule]]</summary>
+## [[Entity Submodule]]
 
-* Test
-</details>
-<details><summary>
+## [[Equipment Submodule]]
 
-### [[Drops Submodule]]</summary>
+## [[Localization Submodule]]
 
-* Test
-</details>
-<details><summary>
+## [[Resources Submodule]]
 
-### [[Entity Submodule]]</summary>
+## [[Rewired Extension Submodule]]
 
-* Test
-</details>
-<details><summary>
+## [[Tilesets Submodule]]
 
-### [[Equipment Submodule]]</summary>
+## [[User Interface Submodule]]
 
-* Test
-</details>
-<details><summary>
-
-### [[Localization Submodule]]</summary>
-
-* Test
-</details>
-<details><summary>
-
-### [[Resources Submodule]]</summary>
-
-* Test
-</details>
-<details><summary>
-
-### [[Rewired Extension Submodule]]</summary>
-
-* Test
-</details>
-<details><summary>
-
-### [[Tilesets Submodule]]</summary>
-
-* Test
-</details>
-<details><summary>
-
-### [[User Interface Submodule]]</summary>
-
-* test
-</details>
-<details><summary>
-
-### [[External Links|Links]]</summary>
-
-* [[Mod.io Links|Links#Mod.io Links]]
-</details>
+## [[External Links|Links]]
+* #### [[Mod.io Links|Links#Mod.io Links]]
