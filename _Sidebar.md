@@ -1,4 +1,5 @@
 ### CoreLib Wiki
+***
 * [Home](https://github.com/CoreKeeperMods/CoreLib/wiki/Home)
 * [Installation](https://github.com/CoreKeeperMods/CoreLib/wiki/Installation)
 * [Editor Module](https://github.com/CoreKeeperMods/CoreLib/wiki/Editor-Module)
