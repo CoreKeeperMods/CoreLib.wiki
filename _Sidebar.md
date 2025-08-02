@@ -56,7 +56,7 @@
 
 * test
 </details>
-<details><summary>[[Links]]</summary>
+<details><summary>[[External Links|Links]]</summary>
 
-* [Links](../Links#Mod.io Links)
+* [[Mod.io Links|Links#Mod.io Links]]
 </details>
