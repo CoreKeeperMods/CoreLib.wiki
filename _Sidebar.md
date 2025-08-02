@@ -1,10 +1,9 @@
-# [[CoreLib Wiki | Home]]
+## [[CoreLib Wiki | Home]]
 * [[Installation]]
-* <a href="http://www.stackoverflow.com" title="read more" id="link-sf" class="Link--primary">Read more</a>
 
 ## [[Editor Module]]
-### Extra Files
-* #### [[How To Build Burst Files]]
+#### Extra Files
+* ##### [[How To Build Burst Files]]
 
 ## [[CoreLib Module]]
 
