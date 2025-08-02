@@ -1,4 +1,6 @@
-<details><summary>[[Home]]</summary>
+<details><summary>
+
+## [[Home]]</summary>
 
 * Test
 </details>
