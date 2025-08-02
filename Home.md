@@ -1,4 +1,4 @@
-# Welcome to the CoreLib wiki!
+## Welcome to the CoreLib wiki!
 
 The Following Wiki is a _**WORK IN PROGRESS**_, please Look [here](https://github.com/CoreKeeperMods/CoreLib/tree/main/Assets/CoreLibPackage) for current documentation
 
