@@ -1,16 +1,8 @@
-<details><summary><span>
+# [[Home]]
 
-### [[Home]]
-<span></summary>
+[[Installation]]
 
-* Test
-</details>
-<details><summary>
 
-[[Installation]]</summary>
-
-* Test
-</details>
 <details><summary>
 
 ### [[Editor Module]]</summary>
