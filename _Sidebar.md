@@ -58,5 +58,5 @@
 </details>
 <details><summary>[[Links]]</summary>
 
-* [[Mod.io Links]]
+* [Links](../Links#Mod.io Links)
 </details>
