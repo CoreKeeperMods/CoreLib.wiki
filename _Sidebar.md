@@ -1,6 +1,7 @@
 ### CoreLib Wiki
 * [Home](https://github.com/CoreKeeperMods/CoreLib/wiki/Home)
 * [Installation](https://github.com/CoreKeeperMods/CoreLib/wiki/Installation)
+* [Editor Module](https://github.com/CoreKeeperMods/CoreLib/wiki/Editor-Module)
 * [CoreLib Module](https://github.com/CoreKeeperMods/CoreLib/wiki/CoreLib-Module)
 * [Audio Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Audio-Submodule)
 * [Commands Submodule](https://github.com/CoreKeeperMods/CoreLib/wiki/Commands-Submodule)
