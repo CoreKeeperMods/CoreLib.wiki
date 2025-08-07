@@ -1,16 +1,6 @@
 ## Welcome to the CoreLib wiki!
 
-The Following Wiki is a _**WORK IN PROGRESS**_, please Look [here](https://github.com/CoreKeeperMods/CoreLib/tree/main/Assets/CoreLibPackage) for current documentation
+> All documentation can be found on the Core Library [Website](https://corekeepermods.github.io/#/)!
 
-<hr>
-
-A modding library for Core Keeper. Provides features that makes modding Core Keeper easier.
-
-**WARNING:** Version 3.0.0 contains breaking changes.
-
-**WARNING:** Version 4.0.0 may contain breaking changes.
-
-## List of features
-- Custom items, blocks, enemies, NPC, etc.
-- Easier access to Rewired input system, localization
-- Custom chat commands
+> `CoreLib 4.x` is currently in development. All submodules will be combined into the main CoreLib mod.
+Any breaking changes will be posted on the documentation website so modders can update their mods quickly and easily. A `pre-release` will also be setup so modders will have time to make any changes before release. This is a ways off, but be prepared for a ***NEW*** more powerful `CoreLib`!
